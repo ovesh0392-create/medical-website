@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Appointment</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <h2>MedCare</h2>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="doctors.html">Doctors</a>
+    <a href="appointment.html">Appointment</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <h1>Book Appointment</h1>
+  <p>Fill the form and we will contact you</p>
+
+  <form onsubmit="alert('Appointment request sent successfully!'); return false;">
+  <input type="text" placeholder="Patient Name" required><br><br>
+  <input type="email" placeholder="Email" required><br><br>
+  <input type="tel" placeholder="Phone Number" required><br><br>
+  <textarea placeholder="Problem description" rows="4"></textarea><br><br>
+  <button class="btn" type="submit">Submit</button>
+</form>
+</section>
+
+</body>
+</html>
